@@ -1,6 +1,6 @@
 # Lishang G
 
-#### AI Engineer · Open Source Builder · ML Engineer · AI Ment
+#### AI Engineer · Open Source Builder · ML Engineer · AI Mento
 </div>
 
 
