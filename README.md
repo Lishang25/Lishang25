@@ -1,6 +1,6 @@
 # Lishang G
 
-#### AI Engineer · Open Source Builder · ML Engineer · AI M
+#### AI Engineer · Open Source Builder · ML Engineer · AI 
 </div>
 
 
